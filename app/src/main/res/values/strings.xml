@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">GithubFundamental</string>
+    <string name="followers">Followers</string>
+    <string name="following">Following</string>
+    <string name="setting">Setting</string>
+    <string name="name">Name</string>
+    <string name="username">Username</string>
+    <string name="bio_github">BIO</string>
+    <string name="location">Location</string>
+    <string name="Username">Search Username</string>
+    <string name="company">Company</string>
+    <string name="dark_mode">Switch Mode</string>
+    <string name="Theme">Theme</string>
+    <string name="Fav">Fav</string>
+</resources>
